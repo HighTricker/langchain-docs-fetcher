@@ -1,0 +1,20 @@
+# Generated docs (users should run the script to generate these)
+langchain-python.md
+langgraph-python.md
+deep-agents-python.md
+langsmith.md
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
